@@ -16,10 +16,10 @@ entities: {
   listings: {
     1: {
       id: 1,
-      title: 'Bright, Central Apt. in Heart of Downtown Berkeley',
-      description: 'Renting out my apartment while I'm away for the summer. The apartment is 
-      clean, has wood-flooring throughout, and is just a 10-minute walk to UC Berkeley.',
-      location: 'Berkeley CA',
+      title: "Bright, Central Apt. in Heart of Downtown Berkeley",
+      description: "Renting out my apartment while I'm away for the summer. The apartment is 
+      clean, has wood-flooring throughout, and is just a 10-minute walk to UC Berkeley.",
+      location: "Berkeley CA",
       price: 95,
       ownerId: 1
     }
@@ -35,7 +35,7 @@ entities: {
   reviews: {
     1: {
       id: 1,
-      body: 'Super clean. Carly was a fantastic host!',
+      body: "Super clean. Carly was a fantastic host!",
       listingId: 1,
       guestId: 2,
     }
