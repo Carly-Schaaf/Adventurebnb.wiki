@@ -16,7 +16,7 @@ column name     | data type | details
 `location`        | string    | not null, indexed
 `price`           | integer   | not null, indexed
 `owner_id`        | integer   | not null, indexed(?), foreign key
-- would `location` reference city, state, country - how would it be formatted?
+- should `location` reference city, state, and country - how should it be formatted?
 - should `price` refer to the price per night?
 --- 
 
@@ -27,6 +27,7 @@ column name     | data type | details
 `listing_id  `    | integer   | not null, indexed, foreign key
 `guest_id`        | integer   | not null, indexed, foreign key
 `date`            | date(?)   | not null, unique to each listing
+- how should `date` be formatted? should there be a separate column for both arrival and departure date?
 --- 
 
 ## `reviews`
