@@ -1,3 +1,4 @@
-# Full stack clone wiki - AirBnB
+# wiki - AirBnB clone
 
-[Schema](Shema)
+[Schema](Schema)
+[State](State)
