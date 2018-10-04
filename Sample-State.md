@@ -23,7 +23,7 @@
             location: "Berkeley, CA",
             price: 95,
             ownerId: 1,
-            photos: [profilePhoto: 'https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg', profilePhoto: 'https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg', profilePhoto: 'https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg'],
+            photos: ['https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg', 'https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg', 'https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg'],
           }
         },
       bookings: {
