@@ -16,7 +16,7 @@ column name     | data type | details
 `location`        | string    | not null, indexed
 `price`           | integer   | not null, indexed
 `owner_id`        | integer   | not null, indexed(?), foreign key
-- would `location` reference city, state, country - or how would it be formated?
+- would `location` reference city, state, country - how would it be formatted?
 - should `price` refer to the price per night?
 --- 
 
