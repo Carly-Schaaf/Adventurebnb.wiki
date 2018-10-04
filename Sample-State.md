@@ -7,10 +7,12 @@
           1: {
             id: 1,
             username: 'carly_ann',
+            profilePhoto: 'https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg',
             },
           2: {
             id: 2,
             username: 'nlw',
+            profilePhoto: 'https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg',
             }
           },
       listings: {
@@ -20,7 +22,8 @@
             description: "Renting out my apartment while I'm away for the summer The apartment is clean, has wood-flooring throughout, and is just a 10-minute walk to UC Berkeley.",
             location: "Berkeley, CA",
             price: 95,
-            ownerId: 1
+            ownerId: 1,
+            photos: [profilePhoto: 'https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg', profilePhoto: 'https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg', profilePhoto: 'https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg'],
           }
         },
       bookings: {
