@@ -34,7 +34,7 @@
       reviews: {
           1: {
             id: 1,
-            body: "Super clean. Carly was a fantastic host!",
+            body: "Super clean. Carly was a fantastic host! But she didn't peel bananas before eating them. Kinda weirded me out.",
             listingId: 1,
             guestId: 2,
           }
