@@ -17,7 +17,7 @@ entities: {
     1: {
       id: 1,
       title: "Bright, Central Apt. in Heart of Downtown Berkeley",
-      description: "Renting out my apartment while I'm away for the summer. The apartment is 
+      description: "Renting out my apartment while I am away for the summer. The apartment is 
       clean, has wood-flooring throughout, and is just a 10-minute walk to UC Berkeley.",
       location: "Berkeley CA",
       price: 95,
