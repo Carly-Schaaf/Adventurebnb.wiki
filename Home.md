@@ -1,4 +1,4 @@
 # wiki - AirBnB clone
 
 - [Schema](Schema)
-- [State](State)
+- [Sample State](Sample%20State)
