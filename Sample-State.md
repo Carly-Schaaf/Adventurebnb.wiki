@@ -23,6 +23,7 @@
             location: "Berkeley, CA",
             price: 95,
             ownerId: 1,
+            maxGuests: 4,
             photos: ['https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg', 'https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg', 'https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg'],
           }
         },
@@ -31,7 +32,9 @@
             id: 1,
             listingId: 1,
             guestId: 2,
-            date: 8/01/2018 - 8/30/2018,
+            arrivalDate: 2018/08/01,
+            departureDate: 2018/08/30,
+            numGuests: 1,
           }
         },
       reviews: {
@@ -39,7 +42,13 @@
             id: 1,
             body: "Super clean. Carly was a fantastic host! But she didn't peel bananas before eating them. Kinda weirded me out.",
             listingId: 1,
-            guestId: 2,
+            userId: 2,
+            accuracy: 4,
+            communication: 5,
+            cleanliness: 5,
+            location: 4,
+            check-in: 4,
+            value: 4
           }
         },
       ui: {
