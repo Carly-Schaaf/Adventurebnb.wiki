@@ -26,7 +26,8 @@ column name     | data type | details
 `id `             | integer   | not null, primary key
 `listing_id  `    | integer   | not null, indexed, foreign key
 `guest_id`        | integer   | not null, indexed, foreign key
-`date`            | date(?)   | not null, unique to each listing
+`arrival_date`    | date(?)   | not null, unique to each listing
+`departure_date`  | date(?)   | not null, unique to each listing
 - how should `date` be formatted? should there be a separate column for both arrival and departure date?
 --- 
 
