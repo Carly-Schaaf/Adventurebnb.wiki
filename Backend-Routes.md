@@ -14,8 +14,8 @@
 * `GET /api/listings` - returns relevant listings (filtered by location and date-range in `data`/`params`)
 * `GET /api/listings/:id` - returns a listing
 * `POST /api/listings` - creates a listing
-* PATCH /api/listings/:id - edits a listing
-* DELETE /api/listings/:id - removes a listing
+* `PATCH /api/listings/:id` - edits a listing
+* `DELETE /api/listings/:id` - removes a listing
 
 ## `bookings`
 * `GET /api/bookings` - returns relevant bookings (filtered by `data`/`params`)
