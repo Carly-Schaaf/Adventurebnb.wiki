@@ -14,7 +14,7 @@ The following routes will be defined in `App`. Their corresponding components wi
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-
+---
 * `/listings`
   * `ListingIndex`
     * `ListingIndexItem`
@@ -27,14 +27,14 @@ The following routes will be defined in `App`. Their corresponding components wi
       * `ReviewIndexItem`
 * `/listings/:listingId/edit`
    * `ListingForm`
-
+---
 * `/bookings/new`
   * `BookingForm`
 * `/bookings/:bookingId`
   * `BookingShow`
 * `/bookings/:bookingId/edit`
    * `BookingForm`
-
+---
 * `/users/:userId`
   * `ProfileComponent`
     * `BookingIndex`
