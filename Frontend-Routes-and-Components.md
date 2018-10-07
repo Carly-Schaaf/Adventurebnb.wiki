@@ -31,7 +31,7 @@ The following routes will be defined in `App`. Their corresponding components wi
       * `BookingIndexItem`
     * `ListingIndex`
       * `ListingIndexItem`
-        * (Logged-in users can see all of their reservations & listings)
+    * Logged-in users can see all of their reservations & listings
     * `ReviewIndex`
       * `ReviewIndexItem`
-        * (Users' reviews are publicly viewable on their profiles)
+        * Users' reviews are publicly viewable on their profiles
