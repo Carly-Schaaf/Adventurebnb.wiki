@@ -23,6 +23,7 @@ column name     | data type | details
 `max_guests`      | integer   | not null, indexed
 - `belongs_to` `user`
 - `has_many` reviews
+- `has_many` bookings
 - should `location` reference city, state, and country - how should it be formatted?
 - should `price` refer to the price per night?
 --- 
