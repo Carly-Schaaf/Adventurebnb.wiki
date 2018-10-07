@@ -42,7 +42,7 @@
             id: 1,
             body: "Super clean. Carly was a fantastic host! But she didn't peel bananas before eating them. Kinda weirded me out.",
             listingId: 1,
-            userId: 2,
+            authorId: 2,
             accuracy: 4,
             communication: 5,
             cleanliness: 5,
