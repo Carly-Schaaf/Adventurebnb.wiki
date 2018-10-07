@@ -9,7 +9,7 @@ This is the component hierarchy:
 The following routes will be defined in `App`. Their corresponding components will be rendered between `NavBar` and `Footer`.
 * `/`
   * `Splash`
-
+---
 * `/login`
   * `SessionForm`
 * `/signup`
