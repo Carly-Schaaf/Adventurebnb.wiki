@@ -19,7 +19,7 @@
 
 ## `bookings`
 * `GET /api/bookings` - returns relevant bookings (filtered by `data`/`params`)
-  * Since all of a user's bookings will only be displayed by the `ProfileComponent`, do I need a `GET` route for all bookings?
+  * Since all of a user's bookings will only be displayed by the `ProfileComponent`, do I need this `GET` route for bookings?
 * `GET /api/bookings/:id` - returns a booking
 * `POST /api/bookings` - creates a booking
 * `PATCH /api/bookings/:id` - edits a booking
@@ -27,5 +27,5 @@
 
 ## `reviews`
 * `GET /api/reviews` - returns relevant reviews (filtered by `data`/`params`)
-   * Since reviews will only be displayed by `ListingShow` and the `ProfileComponent` (i.e. only on a listing page and user profile page), do I need a `GET` route for reviews?
+   * Since reviews will only be displayed by `ListingShow` and the `ProfileComponent` (i.e. only on a listing page and user profile page), do I need this `GET` route for reviews?
 * `POST /api/listings/:listing_id/reviews` - creates a review
