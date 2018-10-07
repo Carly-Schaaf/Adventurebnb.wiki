@@ -1,4 +1,4 @@
-This is the component hierarchy:
+### This is the component hierarchy:
 
 * `Root`
    * `App`
@@ -6,7 +6,7 @@ This is the component hierarchy:
       * (main component goes here)
       * `Footer`
  ---
-The following routes will be defined in `App`. Their corresponding components will be rendered between `NavBar` and `Footer`.
+### The following routes will be defined in `App`. Their corresponding components will be rendered between `NavBar` and `Footer`.
 * `/`
   * `Splash`
 ---
