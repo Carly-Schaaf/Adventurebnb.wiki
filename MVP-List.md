@@ -25,5 +25,6 @@ This Airbnb clone is an application that allows users to publicly offer lodging 
 
 * Host profiles are publicly viewable and display an 'About Me' section and list reviews from all of their listings
 * User profiles are publicly viewable and display an 'About Me' section (I'm thinking I won't have time to include a functionality that allows hosts to review their guests)
+* Logged-in users can see their own listings and/or reservations
 
 6. ### Production README (10/19/2018, 0.5 days)
