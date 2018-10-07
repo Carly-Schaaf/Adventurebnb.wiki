@@ -21,7 +21,7 @@ column name     | data type | details
 `price`           | integer   | not null, indexed
 `owner_id`        | integer   | not null, indexed(?), foreign key
 `max_guests`      | integer   | not null, indexed
-- `belongs_to` `user`
+- `belongs_to` `user` (the owner)
 - `has_many` reviews
 - `has_many` bookings
 - should `location` reference city, state, and country - how should it be formatted?
