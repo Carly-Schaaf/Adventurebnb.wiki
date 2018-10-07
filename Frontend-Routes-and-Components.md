@@ -45,4 +45,4 @@
           * Logged-in users can see all of their listings
     * `ReviewIndex`
       * `ReviewIndexItem`
-          - Users' reviews are publicly viewable on their profiles
+          - Hosts' reviews are publicly viewable on their profiles
