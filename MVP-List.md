@@ -5,16 +5,16 @@ This Airbnb clone is an application that allows users to publicly offer lodging 
 2. ###  New account creation, login, and guest/demo login (10/09/2018, 2 days)
 
 * Users can sign up, sign in, log out
-* Users can user a demo login to try the site
+* Users can use a demo login to try the site
 * Users can't use certain features without logging in (creating or reserving listings)
-* Users that have not stayed at a place cannot review that place (this should maybe be in another stage of the project)
+* Users that have not stayed at a place cannot review that place (this potentially belongs in another stage of the project)
 
 3. ###  Listings (10/11/2018, 3 days - I'm guessing the maps API will take me a while)
 
 * Logged in users can create listings
 * All listings are publicly viewable
 * Users can search for listings by location (should it be by city, state, country - all?) and by availability
-* Listings for a certain location show up on the Google Maps API
+* All listings for a certain location and date can be viewed and show up on the Google Maps API
 
 4. ### Bookings & Reviews (10/16/2018, 2 days)
 
