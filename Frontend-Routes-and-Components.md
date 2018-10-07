@@ -16,7 +16,7 @@ The following routes will be defined in `App`. Their corresponding components wi
 * `/listings`
   * `ListingIndex`
     * `ListingIndexItem`
-         * This will be an index page for listings filtered by location and date. Since I'm guessing my route will need a wildcard for location and date, will this be more like a show page rather than an index page?
+         - returns relevant listings (filtered by location and date-range in `data`/`params`)
 * `/listings/new`
   * `ListingForm`
 * `/bookings/new`
@@ -29,10 +29,10 @@ The following routes will be defined in `App`. Their corresponding components wi
   * `ProfileComponent`
     * `BookingIndex`
       * `BookingIndexItem`
-          * Logged-in users can see all of their reservations
+          - Logged-in users can see all of their reservations
     * `ListingIndex`
       * `ListingIndexItem`
           * Logged-in users can see all of their listings
     * `ReviewIndex`
       * `ReviewIndexItem`
-          * Users' reviews are publicly viewable on their profiles
+          - Users' reviews are publicly viewable on their profiles
