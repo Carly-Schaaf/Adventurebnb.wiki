@@ -5,6 +5,10 @@ column name     | data type | details
 `username  `      | string    | not null, indexed, unique
 `password_digest` | string    | not null
 `session_token`   | string    | not null, indexed, unique
+- `has_many` listings
+- `has_many` bookings
+- `has_many` reviews (as a host `through` listings)
+- `has_many` authored reviews
 --- 
 
 ## `listings`
@@ -17,6 +21,8 @@ column name     | data type | details
 `price`           | integer   | not null, indexed
 `owner_id`        | integer   | not null, indexed(?), foreign key
 `max_guests`      | integer   | not null, indexed
+- `belongs_to` `user`
+- `has_many` reviews
 - should `location` reference city, state, and country - how should it be formatted?
 - should `price` refer to the price per night?
 --- 
@@ -30,6 +36,8 @@ column name     | data type | details
 `arrival_date`    | date(?)   | not null, unique to each listing
 `departure_date`  | date(?)   | not null, unique to each listing
 `num_guests  `    | integer   | not null
+- `belongs_to` `listing`
+- `belongs_to` `user` (the guest)
 - how should `date` be formatted? should there be a separate column for both arrival and departure date?
 --- 
 
@@ -46,5 +54,7 @@ column name     | data type | details
 `location  `    | integer   | not null
 `check-in  `    | integer   | not null
 `value  `       | integer   | not null
+- `belongs_to` `user` (the author)
+- `belongs_to` `listing`
 - the last 6 columns will be numerical ratings on a scale of 1-5, represented by stars
 --- 
