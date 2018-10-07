@@ -1,4 +1,4 @@
-# Welcome to the wiki of my AirBnB Clone
+### Welcome to the wiki of my AirBnB Clone
 
 [Airbnb Clone Live]()
 
