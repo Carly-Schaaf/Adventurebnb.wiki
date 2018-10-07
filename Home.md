@@ -1,6 +1,6 @@
 Welcome to the wiki of my AirBnB Clone
 
-[Airbnb Clone Heroku]()
+[Airbnb Clone Live]()
 
 - [MVP List](MVP%20List)
 - [Database Schema](Database%20Schema)
