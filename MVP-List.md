@@ -12,8 +12,8 @@ This Airbnb clone is an application that allows users to publicly offer lodging 
 3. ###  Listings (CRUD) (10/11/2018, 2 days)
 
 * Logged in users can create listings
-* Logged in users can delete listings
-* Logged in users can edit a listing
+* Logged in users can delete their listing
+* Logged in users can edit their listing
 * All listings are publicly viewable, with an index page and show page
 
 4. ### Listings Search (10/15/2018, 1 day)
@@ -25,16 +25,16 @@ This Airbnb clone is an application that allows users to publicly offer lodging 
 5. ### Bookings (CRUD) & Reviews (10/16/2018, 2 days)
 
 * Logged-in users can make bookings
-* Logged-in users can delete bookings
-* Logged-in users can edit a booking
+* Logged-in users can cancel a booking
+* Logged-in users can edit their booking
 * Users can create reviews for listings they have stayed at
-* Logged-in users can view all their bookings on their profile
-* Reviews of listings are publicly viewable of listings show page
+* Logged-in users can view their bookings on their profile page
+* Reviews are publicly viewable on the listing's show page
 
 6. ### User & Host Profiles (10/18/2018, 1 day)
 
 * Host profiles are publicly viewable and display an 'About Me' section and all reviews from all of their listings
-* User profiles are publicly viewable and display an 'About Me' section (I'm thinking I won't have time to include a functionality that allows hosts to review their guests)
-* Logged-in users can see their own listings and/or reservations
+* User profiles are publicly viewable and display an 'About Me' section (I doubt I will have time to include a functionality that allows hosts to review their guests)
+* Logged-in users can see their own listings and/or bookings on their profile page
 
 7. ### Production README (10/19/2018, 0.5 days)
