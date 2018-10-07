@@ -16,7 +16,7 @@ The following routes will be defined in `App`. Their corresponding components wi
 * `/listings`
   * `ListingIndex`
     * `ListingIndexItem`
-       * This will be an index page for listings filtered by location and date. Will this be more like a show page rather than an index page? Since I'm guessing I will need to include in my route a wildcard for location and date.
+       * This will be an index page for listings filtered by location and date. Since I'm guessing my route will need a wildcard for location and date, will this be more like a show page rather than an index page?
 * `/listings/new`
   * `ListingForm`
 * `/bookings/new`
