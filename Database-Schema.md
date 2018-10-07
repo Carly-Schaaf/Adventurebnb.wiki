@@ -38,7 +38,7 @@ column name     | data type | details
 ----------------|-----------|-----------------------
 `id `           | integer   | not null, primary key
 `body  `        | text      | not null
-`user_id`       | integer   | not null, indexed, foreign key
+`author_id`       | integer   | not null, indexed, foreign key
 `listing_id`    | integer   | not null, indexed, foreign key
 `accuracy  `    | integer   | not null
 `communication `| integer   | not null
