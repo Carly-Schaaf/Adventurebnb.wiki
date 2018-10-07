@@ -9,22 +9,32 @@ This Airbnb clone is an application that allows users to publicly offer lodging 
 * Users can't use certain features without logging in (creating or reserving listings)
 * Users that have not stayed at a place cannot review that place (this potentially belongs in another stage of the project)
 
-3. ###  Listings (10/11/2018, 3 days - I'm guessing the maps API will take me a while)
+3. ###  Listings (CRUD) (10/11/2018, 2 days)
 
 * Logged in users can create listings
-* All listings are publicly viewable
-* Users can search for listings by location (should it be by city, state, country - all?) and by availability
-* All listings for a certain location and date can be viewed and show up on the Google Maps API
+* Logged in users can delete listings
+* Logged in users can edit a listing
+* All listings are publicly viewable, with an index page and show page
 
-4. ### Bookings & Reviews (10/16/2018, 2 days)
+4. ### Listings Search (10/15/2018, 1 day)
 
-* Logged in users can reserve listings
-* Users can review listings they have stayed at
+* Users can search for listings by location and availability
+  * Should the location be the city, state, country - all?
+* Listings show up on the Google Maps API
 
-5. ### User & Host Profiles (10/18/2018, 1 day)
+5. ### Bookings (CRUD) & Reviews (10/16/2018, 2 days)
 
-* Host profiles are publicly viewable and display an 'About Me' section and list reviews from all of their listings
+* Logged-in users can make bookings
+* Logged-in users can delete bookings
+* Logged-in users can edit a booking
+* Users can create reviews for listings they have stayed at
+* Logged-in users can view all their bookings on their profile
+* Reviews of listings are publicly viewable of listings show page
+
+6. ### User & Host Profiles (10/18/2018, 1 day)
+
+* Host profiles are publicly viewable and display an 'About Me' section and all reviews from all of their listings
 * User profiles are publicly viewable and display an 'About Me' section (I'm thinking I won't have time to include a functionality that allows hosts to review their guests)
 * Logged-in users can see their own listings and/or reservations
 
-6. ### Production README (10/19/2018, 0.5 days)
+7. ### Production README (10/19/2018, 0.5 days)
