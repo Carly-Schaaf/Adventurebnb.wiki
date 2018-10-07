@@ -34,12 +34,11 @@ column name     | data type | details
 `id `             | integer   | not null, primary key
 `listing_id  `    | integer   | not null, indexed, foreign key
 `guest_id`        | integer   | not null, indexed, foreign key
-`arrival_date`    | date(?)   | not null, unique to each listing
-`departure_date`  | date(?)   | not null, unique to each listing
+`arrival_date`    | date      | not null, unique to each listing
+`departure_date`  | date      | not null, unique to each listing
 `num_guests  `    | integer   | not null
 - `belongs_to` `listing`
 - `belongs_to` `user` (the guest)
-- how should `date` be formatted? should there be a separate column for both arrival and departure date?
 --- 
 
 ## `reviews`
@@ -47,7 +46,7 @@ column name     | data type | details
 ----------------|-----------|-----------------------
 `id `           | integer   | not null, primary key
 `body  `        | text      | not null
-`author_id`       | integer   | not null, indexed, foreign key
+`author_id`     | integer   | not null, indexed, foreign key
 `listing_id`    | integer   | not null, indexed, foreign key
 `accuracy  `    | integer   | not null
 `communication `| integer   | not null
