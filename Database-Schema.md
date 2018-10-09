@@ -45,7 +45,7 @@ column name     | data type | details
 `iron`            | boolean   | not null, default: false
 `hair_dryer`      | boolean   | not null, default: false
 `pets`            | boolean   | not null, default: false
-`private_entrance`| boolean   | not null, default: false
+`private_entrance` | boolean   | not null, default: false
 `smoke_detector`  | boolean   | not null, default: false
 `carbon_monoxide_detector`| boolean   | not null, default: false
 `first_aid`       | boolean   | not null, default: false
@@ -56,7 +56,7 @@ column name     | data type | details
 - `belongs_to` `user` (the owner)
 - `has_many` reviews
 - `has_many` bookings
-- `Listing` model should validate `type` for `inclusion in: ['Apartment', 'House', 'Secondary Unit', 'Other']`
+- `Listing` model should validate `type` column for `inclusion in: ['Apartment', 'House', 'Secondary Unit', 'Other']`
 --- 
 
 ## `bookings`
