@@ -33,10 +33,25 @@ column name     | data type | details
 `num_bedrooms`    | integer   | not null
 `num_common_spaces' | integer   | not null
 `essentials`      | boolean   | not null, default: false
-`essentials`      | boolean   | not null, default: false
-`essentials`      | boolean   | not null, default: false
-`essentials`      | boolean   | not null, default: false
-
+`wifi`            | boolean   | not null, default: false
+`shampoo`         | boolean   | not null, default: false
+`clothing_storage`| boolean   | not null, default: false
+`tv`              | boolean   | not null, default: false
+`heat`            | boolean   | not null, default: false
+`air_conditioning`| boolean   | not null, default: false
+`breakfast_coffee_tea`| boolean   | not null, default: false
+`desk`            | boolean   | not null, default: false
+`fireplace`       | boolean   | not null, default: false
+`iron`            | boolean   | not null, default: false
+`hair_dryer`      | boolean   | not null, default: false
+`pets`            | boolean   | not null, default: false
+`private_entrance`| boolean   | not null, default: false
+`smoke_detector`  | boolean   | not null, default: false
+`carbon_monoxide_detector`| boolean   | not null, default: false
+`first_aid`       | boolean   | not null, default: false
+`safety_card`     | boolean   | not null, default: false
+`fire_extinguisher`| boolean  | not null, default: false
+`bedroom_lock`    | boolean   | not null, default: false
 
 - `belongs_to` `user` (the owner)
 - `has_many` reviews
