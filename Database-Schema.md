@@ -31,7 +31,7 @@ column name     | data type | details
 `num_bathrooms`   | integer   | not null
 `num_beds`        | integer   | not null
 `num_bedrooms`    | integer   | not null
-`num_common_spaces' | integer   | not null
+`num_common_spaces` | integer   | not null
 `essentials`      | boolean   | not null, default: false
 `wifi`            | boolean   | not null, default: false
 `shampoo`         | boolean   | not null, default: false
