@@ -16,25 +16,25 @@ This Airbnb clone is an application that allows users to publicly offer lodging 
 * Logged in users can edit their listing
 * All listings are publicly viewable, with an index page and show page
 
-4. ### Bookings (CRUD) (10/15/2018, 2 days)
+4. ### Bookings (CRUD) (10/15/2018, 1.5 days)
 
 * Logged-in users can make bookings
 * Logged-in users can cancel a booking
 * Logged-in users can edit their booking
 * Logged-in users can view their bookings on their profile page
 
-5. ### Listings Search (10/17/2018, 1 day)
+5. ### Listings Search (10/16/2018, 1.5 days)
 
 * Users can search for listings by location and availability
   * Should the location be the city, state, country - all?
 * Listings show up on the Google Maps API
 
-6. ### Reviews (10/17/2018, 0.5 days)
+6. ### Reviews (10/18/2018, 0.5 days)
 
 * Users can create reviews for listings they have stayed at
 * Reviews are publicly viewable on a listing's show page
 
-7. ### User & Host Profiles - Bonus (10/17/2018, 1.5 days)
+7. ### User & Host Profiles - Bonus (10/18/2018, 0.5 days)
 
 * Host profiles are publicly viewable and display an 'About Me' section and all reviews from all of their listings
 * User profiles are publicly viewable and display an 'About Me' section (I doubt I will have time to include a functionality that allows hosts to review their guests)
