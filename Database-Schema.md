@@ -17,15 +17,31 @@ column name     | data type | details
 `id `             | integer   | not null, primary key
 `title  `         | string    | not null, indexed
 `description`     | text      | 
-`location`        | string    | not null, indexed
-`price`           | integer   | not null, indexed
-`owner_id`        | integer   | not null, indexed(?), foreign key
+`type`            | string    | not null
+`owner_id`        | integer   | not null, indexed, foreign key
+`address_1`       | string    | not null
+`address_2`       | string    | 
+`state`           | string    | not null, indexed
+`zipcode`         | string    | not null
+`country`         | string    | not null, indexed
+`lat`             | float     | not null
+`lng`             | float     | not null
+`daily_rate`      | integer   | not null, indexed
 `max_guests`      | integer   | not null, indexed
+`num_bathrooms`   | integer   | not null
+`num_beds`        | integer   | not null
+`num_bedrooms`    | integer   | not null
+`num_common_spaces' | integer   | not null
+`essentials`      | boolean   | not null, default: false
+`essentials`      | boolean   | not null, default: false
+`essentials`      | boolean   | not null, default: false
+`essentials`      | boolean   | not null, default: false
+
+
 - `belongs_to` `user` (the owner)
 - `has_many` reviews
 - `has_many` bookings
-- should `location` reference city, state, and country - how should it be formatted?
-- should `price` refer to the price per night?
+- `Listing` model should validate `type` for `inclusion in: ['Apartment', 'House', 'Secondary Unit', 'Other']`
 --- 
 
 ## `bookings`
@@ -46,7 +62,7 @@ column name     | data type | details
 ----------------|-----------|-----------------------
 `id `           | integer   | not null, primary key
 `body  `        | text      | not null
-`author_id`     | integer   | not null, indexed, foreign key
+`author_id`     | integer   | not null, foreign key
 `listing_id`    | integer   | not null, indexed, foreign key
 `accuracy  `    | integer   | not null
 `communication `| integer   | not null
