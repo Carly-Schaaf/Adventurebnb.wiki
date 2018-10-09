@@ -21,7 +21,7 @@
 * `GET /api/bookings` - returns relevant bookings (filtered by `data`/`params`)
   * Since all of a user's bookings will only be rendered by the `ProfileComponent`, do I need this `GET` route for bookings?
 * `GET /api/bookings/:id` - returns a booking
-* `POST /api/bookings` - creates a booking
+* `POST /api/listings/:id/bookings` - creates a booking
 * `PATCH /api/bookings/:id` - edits a booking
 * `DELETE /api/bookings/:id` - removes a booking
 
