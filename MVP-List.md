@@ -21,7 +21,7 @@ This Airbnb clone is an application that allows users to publicly offer lodging 
 * Logged-in users can make bookings
 * Logged-in users can cancel a booking
 * Logged-in users can edit their booking
-* Logged-in users can view their bookings on their profile page
+* Logged-in users can view their bookings using the "My Trips" button in the nav bar
 
 5. ### Listings Search (10/16/2018, 1.5 days)
 
