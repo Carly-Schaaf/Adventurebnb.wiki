@@ -9,11 +9,8 @@ This Airbnb clone is an application that allows users to publicly offer lodging 
 * Users can't use certain features without logging in (creating or reserving listings)
 * Users that have not stayed at a place cannot review that place (this potentially belongs in another stage of the project)
 
-3. ###  Listings (CRUD) (10/11/2018, 2 days)
+3. ###  Listings (10/11/2018, 2 days)
 
-* Logged in users can create listings
-* Logged in users can delete their listing
-* Logged in users can edit their listing
 * All listings are publicly viewable, with an index page and show page
 
 4. ### Bookings (CRUD) (10/15/2018, 1.5 days)
